@@ -2,7 +2,7 @@
 
 Code, data and manuscript files for *“Machine learning forecasting of weekly reported neonatal deaths from
 routine HMIS data in Far North Cameroon: a temporally validated comparison of XGBoost, LightGBM and
-conventional time-series benchmarks”* (PLOS Global Public Health, PGPH-D-26-02192, Revision 1).
+conventional time-series benchmarks”*
 
 Authors: Isaac Touza (ORCID 0009-0003-6288-9458, corresponding), Faraï Lossou Raihana (0009-0000-2599-9584),
 Guidedi Kaladzavi (0000-0002-8414-214X).
@@ -38,23 +38,6 @@ python tools/build_revision.py && python tools/build_letters.py && python tools/
 | `results/` | Generated tables (CSV), figures (PNG/TIFF) and `summary.json` |
 | `tools/` | Tracked-changes engine and scripts that build the revised manuscript and letters |
 | `paper/revision1/` | `Paper_Revision1_marked.docx` (track changes), `Paper_Revision1.docx` (clean), response letter, cover letter, figures Fig1–Fig10 (TIFF) and Supporting Information (S1 Data 2018–2025, S1–S18 Tables, S1–S2 Figs, TRIPOD+AI checklist) |
-
-## What changed in Revision 1 (summary)
-
-* **Leakage fixed.** The original 4/8-week rolling means included the predicted week
-  (`y.rolling(4).mean()` without shift), so `y_t = 4·RM4_t − y_{t−1} − y_{t−2} − y_{t−3}` exactly. All
-  predictors are now computed from weeks `t−1 … t−k`; re-running the original definition reproduces the
-  previously reported R² ≈ 0.79 (S7 Table).
-* **Temporal validation.** Chronological 80/20 split (test: 2022-10-31 → 2023-12-25, 61 weeks);
-  hyperparameters tuned with `TimeSeriesSplit` (forward-chaining) instead of K-fold.
-* **Benchmarks.** Naive, seasonal naive, 8-week moving average, exponential smoothing, ARIMA (AICc) and
-  negative binomial regression.
-* **Multi-horizon recursive forecasts** (1–13 weeks, no intermediate observations), block-bootstrap CIs,
-  Diebold–Mariano tests, split-conformal prediction intervals with coverage, quantitative alert evaluation,
-  Monte Carlo prospective simulations, sensitivity analyses and data-completeness assessment.
-
-**Main result:** with leakage-free features, neither XGBoost nor LightGBM outperforms simple statistical
-benchmarks, and no model anticipates the weeks above the 90th-percentile alert threshold.
 
 ## Data
 
