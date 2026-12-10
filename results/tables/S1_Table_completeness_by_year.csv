@@ -1,0 +1,7 @@
+year,weeks,district_weeks_expected,cells_with_value,explicit_zeros,weeks_no_district_value,districts_ever_reporting,mean_districts_with_value_per_week,total_reported_deaths,pct_cells_with_value,pct_values_explicit_zero
+2018,53,1696,95,2,5,14,1.79,154.0,5.6,2.11
+2019,52,1664,191,3,0,26,3.67,337.0,11.48,1.57
+2020,52,1664,318,23,0,24,6.12,493.0,19.11,7.23
+2021,52,1664,943,672,0,32,18.13,417.0,56.67,71.26
+2022,52,1664,1655,1396,0,32,31.83,489.0,99.46,84.35
+2023,52,1664,1644,1455,0,32,31.62,310.0,98.8,88.5

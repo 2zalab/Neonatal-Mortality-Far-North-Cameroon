@@ -1,0 +1,221 @@
+{
+  "descriptive": {
+    "n_weeks_complete": 130,
+    "complete_from": "2021-07-01",
+    "pct_zero_district_weeks": 86.03365384615384,
+    "top4": [
+      "Maroua 2",
+      "Mokolo",
+      "Yagoua",
+      "Kousseri"
+    ],
+    "top4_share": 62.92682926829268,
+    "top5_share": 67.80487804878048,
+    "n_ge1_per_week": 3,
+    "n_ge05_per_week": 4,
+    "n_very_low": 14,
+    "very_low": [
+      "Kar Hay",
+      "Kolofata",
+      "Hina",
+      "Vele",
+      "Mora",
+      "Maga",
+      "Moulvoudaye",
+      "Pette",
+      "Roua",
+      "Gazawa",
+      "Meri",
+      "Guere",
+      "Goulfey",
+      "Maroua 3"
+    ],
+    "zero_total_complete": [
+      "Goulfey",
+      "Maroua 3"
+    ],
+    "gini": 0.6937500000000001
+  },
+  "hierarchical": {
+    "top_districts": [
+      "Maroua 2",
+      "Mokolo",
+      "Yagoua",
+      "Kousseri"
+    ],
+    "global_params": {
+      "learning_rate": 0.05,
+      "min_child_samples": 40,
+      "n_estimators": 100,
+      "num_leaves": 4
+    },
+    "dm_bottomup_lgbm_vs_direct_ma": {
+      "1": [
+        -0.3951196463218897,
+        0.6941558342582732
+      ],
+      "2": [
+        -0.22368407198266183,
+        0.8237630207701159
+      ],
+      "3": [
+        0.27505450072679516,
+        0.7842193313732995
+      ],
+      "4": [
+        0.48657350275886246,
+        0.6283332714322934
+      ]
+    }
+  },
+  "monitoring": {
+    "months_evaluated": "2022-07 to 2023-12",
+    "n_district_months": 576,
+    "n_high": 9,
+    "n_silence": 14,
+    "districts_with_high": {
+      "Bogo": 1,
+      "Fotokol": 1,
+      "Mada": 1,
+      "Makary": 1,
+      "Maroua 1": 1,
+      "Mogode": 1,
+      "Mokolo": 1,
+      "Moutourwa": 1,
+      "Mozogo": 1
+    },
+    "districts_with_silence": {
+      "Maroua 2": 7,
+      "Makary": 5,
+      "Kaele": 1,
+      "Yagoua": 1
+    },
+    "maroua2_monthly_2023": {
+      "2023-01": 18.0,
+      "2023-02": 2.0,
+      "2023-03": 7.0,
+      "2023-04": 8.0,
+      "2023-05": 0.0,
+      "2023-06": 0.0,
+      "2023-07": 0.0,
+      "2023-08": 0.0,
+      "2023-09": 0.0,
+      "2023-10": 0.0,
+      "2023-11": 1.0,
+      "2023-12": 0.0
+    },
+    "maroua2_mean_2022": 14.416666666666666
+  },
+  "sensitivity_excluding_maroua2": [
+    {
+      "series": "Region excluding Maroua 2",
+      "model": "Moving average (8 wk)",
+      "h": 1,
+      "MAE": 2.1557,
+      "RMSE": 2.7229,
+      "R2": 0.0868,
+      "Bias": 0.25,
+      "DM_vs_MA8": NaN,
+      "p_vs_MA8": NaN
+    },
+    {
+      "series": "Region excluding Maroua 2",
+      "model": "Moving average (8 wk)",
+      "h": 4,
+      "MAE": 2.2869,
+      "RMSE": 2.8682,
+      "R2": -0.0133,
+      "Bias": 0.4098,
+      "DM_vs_MA8": NaN,
+      "p_vs_MA8": NaN
+    },
+    {
+      "series": "Region excluding Maroua 2",
+      "model": "ARIMA",
+      "h": 1,
+      "MAE": 2.3018,
+      "RMSE": 2.82,
+      "R2": 0.0204,
+      "Bias": 0.4349,
+      "DM_vs_MA8": 0.6478,
+      "p_vs_MA8": 0.5196
+    },
+    {
+      "series": "Region excluding Maroua 2",
+      "model": "ARIMA",
+      "h": 4,
+      "MAE": 2.4615,
+      "RMSE": 2.9242,
+      "R2": -0.0533,
+      "Bias": 0.6581,
+      "DM_vs_MA8": 0.3372,
+      "p_vs_MA8": 0.7371
+    },
+    {
+      "series": "Region excluding Maroua 2",
+      "model": "Naive",
+      "h": 1,
+      "MAE": 2.6557,
+      "RMSE": 3.5204,
+      "R2": -0.5266,
+      "Bias": 0.0656,
+      "DM_vs_MA8": 2.6399,
+      "p_vs_MA8": 0.0106
+    },
+    {
+      "series": "Region excluding Maroua 2",
+      "model": "Naive",
+      "h": 4,
+      "MAE": 3.2459,
+      "RMSE": 3.9712,
+      "R2": -0.9426,
+      "Bias": 0.2295,
+      "DM_vs_MA8": 4.9203,
+      "p_vs_MA8": 0.0
+    },
+    {
+      "series": "Region excluding Maroua 2",
+      "model": "XGBoost (tuned)",
+      "h": 1,
+      "MAE": 3.2609,
+      "RMSE": 3.8892,
+      "R2": -0.8632,
+      "Bias": 1.4361,
+      "DM_vs_MA8": 3.3312,
+      "p_vs_MA8": 0.0015
+    },
+    {
+      "series": "Region excluding Maroua 2",
+      "model": "XGBoost (tuned)",
+      "h": 4,
+      "MAE": 2.9453,
+      "RMSE": 3.5074,
+      "R2": -0.5154,
+      "Bias": 0.9026,
+      "DM_vs_MA8": 1.6551,
+      "p_vs_MA8": 0.1031
+    },
+    {
+      "series": "Region excluding Maroua 2",
+      "model": "LightGBM (tuned)",
+      "h": 1,
+      "MAE": 2.7169,
+      "RMSE": 3.1982,
+      "R2": -0.2599,
+      "Bias": 0.9231,
+      "DM_vs_MA8": 2.3764,
+      "p_vs_MA8": 0.0207
+    },
+    {
+      "series": "Region excluding Maroua 2",
+      "model": "LightGBM (tuned)",
+      "h": 4,
+      "MAE": 2.8966,
+      "RMSE": 3.3314,
+      "R2": -0.3671,
+      "Bias": 1.3531,
+      "DM_vs_MA8": 1.1026,
+      "p_vs_MA8": 0.2746
+    }
+  ]
+}

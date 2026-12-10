@@ -1,0 +1,33 @@
+model,h,level,coverage_pct,mean_width
+XGBoost (tuned),1,0.8,77.88,11.18
+XGBoost (tuned),1,0.95,97.12,16.93
+XGBoost (tuned),2,0.8,81.73,11.59
+XGBoost (tuned),2,0.95,97.12,17.22
+XGBoost (tuned),3,0.8,82.69,12.26
+XGBoost (tuned),3,0.95,97.12,17.57
+XGBoost (tuned),4,0.8,91.35,13.08
+XGBoost (tuned),4,0.95,97.12,17.21
+LightGBM (tuned),1,0.8,78.85,11.54
+LightGBM (tuned),1,0.95,95.19,16.36
+LightGBM (tuned),2,0.8,78.85,11.23
+LightGBM (tuned),2,0.95,96.15,16.71
+LightGBM (tuned),3,0.8,82.69,11.97
+LightGBM (tuned),3,0.95,98.08,17.0
+LightGBM (tuned),4,0.8,88.46,12.71
+LightGBM (tuned),4,0.95,98.08,17.27
+ARIMA,1,0.8,75.96,9.91
+ARIMA,1,0.95,92.31,13.94
+ARIMA,2,0.8,78.85,10.03
+ARIMA,2,0.95,92.31,14.21
+ARIMA,3,0.8,79.81,10.15
+ARIMA,3,0.95,93.27,14.31
+ARIMA,4,0.8,81.73,10.6
+ARIMA,4,0.95,97.12,14.87
+Moving average (8 wk),1,0.8,76.92,10.3
+Moving average (8 wk),1,0.95,91.35,14.29
+Moving average (8 wk),2,0.8,81.73,10.61
+Moving average (8 wk),2,0.95,91.35,14.45
+Moving average (8 wk),3,0.8,81.73,10.31
+Moving average (8 wk),3,0.95,93.27,14.46
+Moving average (8 wk),4,0.8,84.62,10.71
+Moving average (8 wk),4,0.95,94.23,15.73

@@ -1,0 +1,5 @@
+model,year,observed_total,simulated_median_total,sim_lo95,sim_hi95,weekly_coverage80_pct,weekly_coverage95_pct,MAE_median_path
+XGBoost (tuned),2024,285.0,398.9,260.5,515.2,88.68,100.0,3.71
+XGBoost (tuned),2025,412.0,400.3,276.1,513.5,90.2,96.08,4.38
+LightGBM (tuned),2024,285.0,361.3,225.3,485.5,81.13,100.0,3.68
+LightGBM (tuned),2025,412.0,379.3,232.9,487.9,90.2,96.08,4.22

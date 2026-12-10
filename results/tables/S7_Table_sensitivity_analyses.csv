@@ -1,0 +1,31 @@
+analysis,model,h,MAE,RMSE,R2,Sensitivity,PPV,cv_rmse
+Main analysis,XGBoost (tuned),1,4.199,4.894,-0.537,0.0,,
+Main analysis,XGBoost (tuned),4,4.523,5.4,-0.871,0.0,0.0,
+Training from 2019 (exclude 2018),XGBoost (tuned),1,5.106,6.011,-1.319,0.0,0.0,
+Training from 2019 (exclude 2018),XGBoost (tuned),4,4.495,5.347,-0.835,0.0,0.0,
+Training from 2021 (high-completeness period),XGBoost (tuned),1,5.063,5.794,-1.155,0.0,0.0,
+Training from 2021 (high-completeness period),XGBoost (tuned),4,5.02,5.989,-1.302,0.0,0.0,
+Main analysis,LightGBM (tuned),1,3.231,3.869,0.039,0.0,,
+Main analysis,LightGBM (tuned),4,3.789,4.602,-0.359,0.0,,
+Training from 2019 (exclude 2018),LightGBM (tuned),1,3.784,4.489,-0.293,0.0,,
+Training from 2019 (exclude 2018),LightGBM (tuned),4,4.304,5.288,-0.795,0.0,0.0,
+Training from 2021 (high-completeness period),LightGBM (tuned),1,3.791,4.564,-0.337,0.0,,
+Training from 2021 (high-completeness period),LightGBM (tuned),4,4.248,5.204,-0.738,0.0,,
+Ablation: without year,XGBoost (tuned),1,3.173,4.017,-0.035,0.0,,5.089
+Ablation: without year,XGBoost (tuned),4,3.387,4.363,-0.222,0.0,0.0,5.089
+Ablation: without year,LightGBM (tuned),1,2.831,3.644,0.148,0.0,,4.774
+Ablation: without year,LightGBM (tuned),4,2.861,3.895,0.026,0.0,,4.774
+Ablation: autoregressive terms only,XGBoost (tuned),1,3.15,4.178,-0.12,0.25,0.5,5.317
+Ablation: autoregressive terms only,XGBoost (tuned),4,2.927,4.005,-0.029,0.0,,5.317
+Ablation: autoregressive terms only,LightGBM (tuned),1,2.787,3.593,0.171,0.0,,4.735
+Ablation: autoregressive terms only,LightGBM (tuned),4,2.98,3.869,0.039,0.0,,4.735
+Poisson objective,XGBoost (tuned),1,3.733,4.423,-0.255,0.0,,
+Poisson objective,XGBoost (tuned),4,4.103,4.966,-0.583,0.0,,
+Poisson objective,LightGBM (tuned),1,3.253,3.895,0.027,0.0,,
+Poisson objective,LightGBM (tuned),4,3.676,4.427,-0.258,0.0,,
+Expanding-window re-training every 13 weeks,XGBoost (tuned),1,3.69,4.47,-0.282,0.0,,
+Expanding-window re-training every 13 weeks,XGBoost (tuned),4,3.543,4.361,-0.22,0.0,,
+Expanding-window re-training every 13 weeks,LightGBM (tuned),1,3.246,3.921,0.014,0.0,,
+Expanding-window re-training every 13 weeks,LightGBM (tuned),4,3.353,4.164,-0.113,0.0,,
+Leaky feature definition (rolling means include week t),XGBoost (leaky features),1,1.305,1.796,0.793,,,
+Leaky feature definition (rolling means include week t),LightGBM (leaky features),1,1.627,2.076,0.723,,,

@@ -1,0 +1,11 @@
+series,model,h,MAE,RMSE,R2,Bias,DM_vs_MA8,p_vs_MA8
+Region excluding Maroua 2,Moving average (8 wk),1,2.156,2.723,0.087,0.25,,
+Region excluding Maroua 2,Moving average (8 wk),4,2.287,2.868,-0.013,0.41,,
+Region excluding Maroua 2,ARIMA,1,2.302,2.82,0.02,0.435,0.648,0.52
+Region excluding Maroua 2,ARIMA,4,2.461,2.924,-0.053,0.658,0.337,0.737
+Region excluding Maroua 2,Naive,1,2.656,3.52,-0.527,0.066,2.64,0.011
+Region excluding Maroua 2,Naive,4,3.246,3.971,-0.943,0.23,4.92,0.0
+Region excluding Maroua 2,XGBoost (tuned),1,3.261,3.889,-0.863,1.436,3.331,0.001
+Region excluding Maroua 2,XGBoost (tuned),4,2.945,3.507,-0.515,0.903,1.655,0.103
+Region excluding Maroua 2,LightGBM (tuned),1,2.717,3.198,-0.26,0.923,2.376,0.021
+Region excluding Maroua 2,LightGBM (tuned),4,2.897,3.331,-0.367,1.353,1.103,0.275

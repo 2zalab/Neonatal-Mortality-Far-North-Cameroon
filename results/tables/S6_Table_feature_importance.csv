@@ -1,0 +1,17 @@
+model,feature,MAE_increase,sd,split_or_gain_share
+XGBoost (tuned),year,0.0,0.0,0.143
+XGBoost (tuned),month,-0.0861,0.0468,0.0742
+XGBoost (tuned),iso_week,0.0091,0.1181,0.1048
+XGBoost (tuned),lag1,0.1124,0.1022,0.0989
+XGBoost (tuned),lag2,-0.0552,0.0936,0.1122
+XGBoost (tuned),lag3,-0.0332,0.062,0.1013
+XGBoost (tuned),rm4,0.2199,0.1221,0.1391
+XGBoost (tuned),rm8,0.1192,0.1223,0.2264
+LightGBM (tuned),year,0.0,0.0,0.103
+LightGBM (tuned),month,-0.0189,0.0197,0.0639
+LightGBM (tuned),iso_week,-0.1235,0.0749,0.168
+LightGBM (tuned),lag1,0.1727,0.0682,0.1503
+LightGBM (tuned),lag2,-0.1433,0.0649,0.1728
+LightGBM (tuned),lag3,0.0138,0.0404,0.1089
+LightGBM (tuned),rm4,0.1354,0.0682,0.1314
+LightGBM (tuned),rm8,0.175,0.102,0.1018

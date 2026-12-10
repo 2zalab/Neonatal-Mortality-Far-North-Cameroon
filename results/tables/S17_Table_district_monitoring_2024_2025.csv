@@ -1,0 +1,769 @@
+district,department,month,observed,expected,upper_975,high_signal,silence_signal
+Bogo,Diamaré,2024-01,0.0,0.667,6.0,False,False
+Bogo,Diamaré,2024-02,0.0,0.583,6.0,False,False
+Bogo,Diamaré,2024-03,1.0,0.583,6.0,False,False
+Bogo,Diamaré,2024-04,0.0,0.667,6.0,False,False
+Bogo,Diamaré,2024-05,0.0,0.167,1.0,False,False
+Bogo,Diamaré,2024-06,9.0,0.167,1.0,True,False
+Bogo,Diamaré,2024-07,0.0,0.917,8.0,False,False
+Bogo,Diamaré,2024-08,0.0,0.917,8.0,False,False
+Bogo,Diamaré,2024-09,0.0,0.917,8.0,False,False
+Bogo,Diamaré,2024-10,0.0,0.917,8.0,False,False
+Bogo,Diamaré,2024-11,0.0,0.917,8.0,False,False
+Bogo,Diamaré,2024-12,0.0,0.917,8.0,False,False
+Bogo,Diamaré,2025-01,0.0,0.833,8.0,False,False
+Bogo,Diamaré,2025-02,0.0,0.833,8.0,False,False
+Bogo,Diamaré,2025-03,1.0,0.833,8.0,False,False
+Bogo,Diamaré,2025-04,0.0,0.833,8.0,False,False
+Bogo,Diamaré,2025-05,0.0,0.833,8.0,False,False
+Bogo,Diamaré,2025-06,0.0,0.833,8.0,False,False
+Bogo,Diamaré,2025-07,0.0,0.083,1.0,False,False
+Bogo,Diamaré,2025-08,0.0,0.083,1.0,False,False
+Bogo,Diamaré,2025-09,0.0,0.083,1.0,False,False
+Bogo,Diamaré,2025-10,0.0,0.083,1.0,False,False
+Bogo,Diamaré,2025-11,0.0,0.083,1.0,False,False
+Bogo,Diamaré,2025-12,0.0,0.083,1.0,False,False
+Bourha,Mayo-Tsanaga,2024-01,15.0,0.083,1.0,True,False
+Bourha,Mayo-Tsanaga,2024-02,1.0,1.333,13.0,False,False
+Bourha,Mayo-Tsanaga,2024-03,0.0,1.417,14.0,False,False
+Bourha,Mayo-Tsanaga,2024-04,0.0,1.417,14.0,False,False
+Bourha,Mayo-Tsanaga,2024-05,0.0,1.417,14.0,False,False
+Bourha,Mayo-Tsanaga,2024-06,1.0,1.417,14.0,False,False
+Bourha,Mayo-Tsanaga,2024-07,3.0,1.417,14.0,False,False
+Bourha,Mayo-Tsanaga,2024-08,0.0,1.667,14.0,False,False
+Bourha,Mayo-Tsanaga,2024-09,0.0,1.667,14.0,False,False
+Bourha,Mayo-Tsanaga,2024-10,1.0,1.667,14.0,False,False
+Bourha,Mayo-Tsanaga,2024-11,2.0,1.75,14.0,False,False
+Bourha,Mayo-Tsanaga,2024-12,0.0,1.917,14.0,False,False
+Bourha,Mayo-Tsanaga,2025-01,0.0,1.917,14.0,False,False
+Bourha,Mayo-Tsanaga,2025-02,0.0,0.667,3.0,False,False
+Bourha,Mayo-Tsanaga,2025-03,0.0,0.583,3.0,False,False
+Bourha,Mayo-Tsanaga,2025-04,1.0,0.583,3.0,False,False
+Bourha,Mayo-Tsanaga,2025-05,0.0,0.667,3.0,False,False
+Bourha,Mayo-Tsanaga,2025-06,0.0,0.667,3.0,False,False
+Bourha,Mayo-Tsanaga,2025-07,0.0,0.583,3.0,False,False
+Bourha,Mayo-Tsanaga,2025-08,0.0,0.333,2.0,False,False
+Bourha,Mayo-Tsanaga,2025-09,0.0,0.333,2.0,False,False
+Bourha,Mayo-Tsanaga,2025-10,0.0,0.333,2.0,False,False
+Bourha,Mayo-Tsanaga,2025-11,0.0,0.25,2.0,False,False
+Bourha,Mayo-Tsanaga,2025-12,0.0,0.083,1.0,False,False
+Fotokol,Logone-et-Chari,2024-01,0.0,0.417,3.0,False,False
+Fotokol,Logone-et-Chari,2024-02,0.0,0.333,3.0,False,False
+Fotokol,Logone-et-Chari,2024-03,0.0,0.083,1.0,False,False
+Fotokol,Logone-et-Chari,2024-04,0.0,0.083,1.0,False,False
+Fotokol,Logone-et-Chari,2024-05,0.0,0.083,1.0,False,False
+Fotokol,Logone-et-Chari,2024-06,0.0,0.083,1.0,False,False
+Fotokol,Logone-et-Chari,2024-07,0.0,0.083,1.0,False,False
+Fotokol,Logone-et-Chari,2024-08,0.0,0.083,1.0,False,False
+Fotokol,Logone-et-Chari,2024-09,0.0,0.0,0.0,False,False
+Fotokol,Logone-et-Chari,2024-10,0.0,0.0,0.0,False,False
+Fotokol,Logone-et-Chari,2024-11,0.0,0.0,0.0,False,False
+Fotokol,Logone-et-Chari,2024-12,0.0,0.0,0.0,False,False
+Fotokol,Logone-et-Chari,2025-01,0.0,0.0,0.0,False,False
+Fotokol,Logone-et-Chari,2025-02,0.0,0.0,0.0,False,False
+Fotokol,Logone-et-Chari,2025-03,0.0,0.0,0.0,False,False
+Fotokol,Logone-et-Chari,2025-04,1.0,0.0,0.0,False,False
+Fotokol,Logone-et-Chari,2025-05,0.0,0.083,1.0,False,False
+Fotokol,Logone-et-Chari,2025-06,0.0,0.083,1.0,False,False
+Fotokol,Logone-et-Chari,2025-07,0.0,0.083,1.0,False,False
+Fotokol,Logone-et-Chari,2025-08,2.0,0.083,1.0,False,False
+Fotokol,Logone-et-Chari,2025-09,0.0,0.25,2.0,False,False
+Fotokol,Logone-et-Chari,2025-10,0.0,0.25,2.0,False,False
+Fotokol,Logone-et-Chari,2025-11,0.0,0.25,2.0,False,False
+Fotokol,Logone-et-Chari,2025-12,0.0,0.25,2.0,False,False
+Gazawa,Diamaré,2024-01,0.0,0.083,1.0,False,False
+Gazawa,Diamaré,2024-02,0.0,0.083,1.0,False,False
+Gazawa,Diamaré,2024-03,1.0,0.083,1.0,False,False
+Gazawa,Diamaré,2024-04,0.0,0.167,1.0,False,False
+Gazawa,Diamaré,2024-05,0.0,0.167,1.0,False,False
+Gazawa,Diamaré,2024-06,1.0,0.167,1.0,False,False
+Gazawa,Diamaré,2024-07,0.0,0.167,1.0,False,False
+Gazawa,Diamaré,2024-08,0.0,0.167,1.0,False,False
+Gazawa,Diamaré,2024-09,0.0,0.167,1.0,False,False
+Gazawa,Diamaré,2024-10,0.0,0.167,1.0,False,False
+Gazawa,Diamaré,2024-11,0.0,0.167,1.0,False,False
+Gazawa,Diamaré,2024-12,0.0,0.167,1.0,False,False
+Gazawa,Diamaré,2025-01,0.0,0.167,1.0,False,False
+Gazawa,Diamaré,2025-02,0.0,0.167,1.0,False,False
+Gazawa,Diamaré,2025-03,0.0,0.167,1.0,False,False
+Gazawa,Diamaré,2025-04,0.0,0.083,1.0,False,False
+Gazawa,Diamaré,2025-05,0.0,0.083,1.0,False,False
+Gazawa,Diamaré,2025-06,0.0,0.083,1.0,False,False
+Gazawa,Diamaré,2025-07,0.0,0.0,0.0,False,False
+Gazawa,Diamaré,2025-08,0.0,0.0,0.0,False,False
+Gazawa,Diamaré,2025-09,0.0,0.0,0.0,False,False
+Gazawa,Diamaré,2025-10,1.0,0.0,0.0,False,False
+Gazawa,Diamaré,2025-11,0.0,0.083,1.0,False,False
+Gazawa,Diamaré,2025-12,0.0,0.083,1.0,False,False
+Goulfey,Logone-et-Chari,2024-01,0.0,0.0,0.0,False,False
+Goulfey,Logone-et-Chari,2024-02,0.0,0.0,0.0,False,False
+Goulfey,Logone-et-Chari,2024-03,3.0,0.0,0.0,True,False
+Goulfey,Logone-et-Chari,2024-04,0.0,0.25,3.0,False,False
+Goulfey,Logone-et-Chari,2024-05,0.0,0.25,3.0,False,False
+Goulfey,Logone-et-Chari,2024-06,0.0,0.25,3.0,False,False
+Goulfey,Logone-et-Chari,2024-07,0.0,0.25,3.0,False,False
+Goulfey,Logone-et-Chari,2024-08,0.0,0.25,3.0,False,False
+Goulfey,Logone-et-Chari,2024-09,0.0,0.25,3.0,False,False
+Goulfey,Logone-et-Chari,2024-10,0.0,0.25,3.0,False,False
+Goulfey,Logone-et-Chari,2024-11,0.0,0.25,3.0,False,False
+Goulfey,Logone-et-Chari,2024-12,0.0,0.25,3.0,False,False
+Goulfey,Logone-et-Chari,2025-01,0.0,0.25,3.0,False,False
+Goulfey,Logone-et-Chari,2025-02,0.0,0.25,3.0,False,False
+Goulfey,Logone-et-Chari,2025-03,0.0,0.25,3.0,False,False
+Goulfey,Logone-et-Chari,2025-04,0.0,0.0,0.0,False,False
+Goulfey,Logone-et-Chari,2025-05,0.0,0.0,0.0,False,False
+Goulfey,Logone-et-Chari,2025-06,0.0,0.0,0.0,False,False
+Goulfey,Logone-et-Chari,2025-07,0.0,0.0,0.0,False,False
+Goulfey,Logone-et-Chari,2025-08,0.0,0.0,0.0,False,False
+Goulfey,Logone-et-Chari,2025-09,1.0,0.0,0.0,False,False
+Goulfey,Logone-et-Chari,2025-10,0.0,0.083,1.0,False,False
+Goulfey,Logone-et-Chari,2025-11,0.0,0.083,1.0,False,False
+Goulfey,Logone-et-Chari,2025-12,0.0,0.083,1.0,False,False
+Guere,Mayo-Danay,2024-01,0.0,0.0,0.0,False,False
+Guere,Mayo-Danay,2024-02,0.0,0.0,0.0,False,False
+Guere,Mayo-Danay,2024-03,0.0,0.0,0.0,False,False
+Guere,Mayo-Danay,2024-04,0.0,0.0,0.0,False,False
+Guere,Mayo-Danay,2024-05,0.0,0.0,0.0,False,False
+Guere,Mayo-Danay,2024-06,2.0,0.0,0.0,False,False
+Guere,Mayo-Danay,2024-07,0.0,0.167,2.0,False,False
+Guere,Mayo-Danay,2024-08,0.0,0.167,2.0,False,False
+Guere,Mayo-Danay,2024-09,0.0,0.167,2.0,False,False
+Guere,Mayo-Danay,2024-10,0.0,0.167,2.0,False,False
+Guere,Mayo-Danay,2024-11,0.0,0.167,2.0,False,False
+Guere,Mayo-Danay,2024-12,0.0,0.167,2.0,False,False
+Guere,Mayo-Danay,2025-01,0.0,0.167,2.0,False,False
+Guere,Mayo-Danay,2025-02,0.0,0.167,2.0,False,False
+Guere,Mayo-Danay,2025-03,0.0,0.167,2.0,False,False
+Guere,Mayo-Danay,2025-04,1.0,0.167,2.0,False,False
+Guere,Mayo-Danay,2025-05,0.0,0.25,2.0,False,False
+Guere,Mayo-Danay,2025-06,0.0,0.25,2.0,False,False
+Guere,Mayo-Danay,2025-07,0.0,0.083,1.0,False,False
+Guere,Mayo-Danay,2025-08,0.0,0.083,1.0,False,False
+Guere,Mayo-Danay,2025-09,1.0,0.083,1.0,False,False
+Guere,Mayo-Danay,2025-10,4.0,0.167,1.0,True,False
+Guere,Mayo-Danay,2025-11,0.0,0.5,4.0,False,False
+Guere,Mayo-Danay,2025-12,0.0,0.5,4.0,False,False
+Guidiguis,Mayo-Kani,2024-01,0.0,0.417,3.0,False,False
+Guidiguis,Mayo-Kani,2024-02,0.0,0.417,3.0,False,False
+Guidiguis,Mayo-Kani,2024-03,0.0,0.417,3.0,False,False
+Guidiguis,Mayo-Kani,2024-04,0.0,0.417,3.0,False,False
+Guidiguis,Mayo-Kani,2024-05,1.0,0.417,3.0,False,False
+Guidiguis,Mayo-Kani,2024-06,3.0,0.333,2.0,True,False
+Guidiguis,Mayo-Kani,2024-07,1.0,0.417,3.0,False,False
+Guidiguis,Mayo-Kani,2024-08,1.0,0.5,3.0,False,False
+Guidiguis,Mayo-Kani,2024-09,0.0,0.583,3.0,False,False
+Guidiguis,Mayo-Kani,2024-10,2.0,0.5,3.0,False,False
+Guidiguis,Mayo-Kani,2024-11,1.0,0.667,3.0,False,False
+Guidiguis,Mayo-Kani,2024-12,1.0,0.75,3.0,False,False
+Guidiguis,Mayo-Kani,2025-01,1.0,0.833,3.0,False,False
+Guidiguis,Mayo-Kani,2025-02,0.0,0.917,3.0,False,False
+Guidiguis,Mayo-Kani,2025-03,1.0,0.917,3.0,False,False
+Guidiguis,Mayo-Kani,2025-04,1.0,1.0,3.0,False,False
+Guidiguis,Mayo-Kani,2025-05,1.0,1.083,3.0,False,False
+Guidiguis,Mayo-Kani,2025-06,2.0,1.083,3.0,False,False
+Guidiguis,Mayo-Kani,2025-07,0.0,1.0,3.0,False,False
+Guidiguis,Mayo-Kani,2025-08,2.0,0.917,3.0,False,False
+Guidiguis,Mayo-Kani,2025-09,7.0,1.0,3.0,True,False
+Guidiguis,Mayo-Kani,2025-10,3.0,1.583,6.0,False,False
+Guidiguis,Mayo-Kani,2025-11,3.0,1.667,7.0,False,False
+Guidiguis,Mayo-Kani,2025-12,2.0,1.833,7.0,False,False
+Hina,Mayo-Tsanaga,2024-01,0.0,0.0,0.0,False,False
+Hina,Mayo-Tsanaga,2024-02,0.0,0.0,0.0,False,False
+Hina,Mayo-Tsanaga,2024-03,0.0,0.0,0.0,False,False
+Hina,Mayo-Tsanaga,2024-04,9.0,0.0,0.0,True,False
+Hina,Mayo-Tsanaga,2024-05,0.0,0.75,8.0,False,False
+Hina,Mayo-Tsanaga,2024-06,0.0,0.75,8.0,False,False
+Hina,Mayo-Tsanaga,2024-07,0.0,0.75,8.0,False,False
+Hina,Mayo-Tsanaga,2024-08,0.0,0.75,8.0,False,False
+Hina,Mayo-Tsanaga,2024-09,0.0,0.75,8.0,False,False
+Hina,Mayo-Tsanaga,2024-10,0.0,0.75,8.0,False,False
+Hina,Mayo-Tsanaga,2024-11,0.0,0.75,8.0,False,False
+Hina,Mayo-Tsanaga,2024-12,0.0,0.75,8.0,False,False
+Hina,Mayo-Tsanaga,2025-01,0.0,0.75,8.0,False,False
+Hina,Mayo-Tsanaga,2025-02,0.0,0.75,8.0,False,False
+Hina,Mayo-Tsanaga,2025-03,0.0,0.75,8.0,False,False
+Hina,Mayo-Tsanaga,2025-04,0.0,0.75,8.0,False,False
+Hina,Mayo-Tsanaga,2025-05,0.0,0.0,0.0,False,False
+Hina,Mayo-Tsanaga,2025-06,0.0,0.0,0.0,False,False
+Hina,Mayo-Tsanaga,2025-07,0.0,0.0,0.0,False,False
+Hina,Mayo-Tsanaga,2025-08,0.0,0.0,0.0,False,False
+Hina,Mayo-Tsanaga,2025-09,0.0,0.0,0.0,False,False
+Hina,Mayo-Tsanaga,2025-10,0.0,0.0,0.0,False,False
+Hina,Mayo-Tsanaga,2025-11,0.0,0.0,0.0,False,False
+Hina,Mayo-Tsanaga,2025-12,0.0,0.0,0.0,False,False
+Kaele,Mayo-Kani,2024-01,1.0,0.917,3.0,False,False
+Kaele,Mayo-Kani,2024-02,0.0,1.0,3.0,False,False
+Kaele,Mayo-Kani,2024-03,0.0,0.917,3.0,False,False
+Kaele,Mayo-Kani,2024-04,9.0,0.833,3.0,True,False
+Kaele,Mayo-Kani,2024-05,0.0,1.417,9.0,False,False
+Kaele,Mayo-Kani,2024-06,0.0,1.417,9.0,False,False
+Kaele,Mayo-Kani,2024-07,2.0,1.167,9.0,False,False
+Kaele,Mayo-Kani,2024-08,2.0,1.333,9.0,False,False
+Kaele,Mayo-Kani,2024-09,0.0,1.333,9.0,False,False
+Kaele,Mayo-Kani,2024-10,0.0,1.25,9.0,False,False
+Kaele,Mayo-Kani,2024-11,0.0,1.25,9.0,False,False
+Kaele,Mayo-Kani,2024-12,2.0,1.25,9.0,False,False
+Kaele,Mayo-Kani,2025-01,1.0,1.333,9.0,False,False
+Kaele,Mayo-Kani,2025-02,1.0,1.333,9.0,False,False
+Kaele,Mayo-Kani,2025-03,0.0,1.417,9.0,False,False
+Kaele,Mayo-Kani,2025-04,1.0,1.417,9.0,False,False
+Kaele,Mayo-Kani,2025-05,0.0,0.75,3.0,False,False
+Kaele,Mayo-Kani,2025-06,0.0,0.75,3.0,False,False
+Kaele,Mayo-Kani,2025-07,0.0,0.75,3.0,False,False
+Kaele,Mayo-Kani,2025-08,1.0,0.583,3.0,False,False
+Kaele,Mayo-Kani,2025-09,0.0,0.5,2.0,False,False
+Kaele,Mayo-Kani,2025-10,0.0,0.5,2.0,False,False
+Kaele,Mayo-Kani,2025-11,1.0,0.5,2.0,False,False
+Kaele,Mayo-Kani,2025-12,0.0,0.583,2.0,False,False
+Kar Hay,Mayo-Danay,2024-01,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2024-02,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2024-03,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2024-04,0.0,0.0,0.0,False,False
+Kar Hay,Mayo-Danay,2024-05,0.0,0.0,0.0,False,False
+Kar Hay,Mayo-Danay,2024-06,0.0,0.0,0.0,False,False
+Kar Hay,Mayo-Danay,2024-07,0.0,0.0,0.0,False,False
+Kar Hay,Mayo-Danay,2024-08,1.0,0.0,0.0,False,False
+Kar Hay,Mayo-Danay,2024-09,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2024-10,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2024-11,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2024-12,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2025-01,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2025-02,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2025-03,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2025-04,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2025-05,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2025-06,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2025-07,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2025-08,0.0,0.083,1.0,False,False
+Kar Hay,Mayo-Danay,2025-09,0.0,0.0,0.0,False,False
+Kar Hay,Mayo-Danay,2025-10,0.0,0.0,0.0,False,False
+Kar Hay,Mayo-Danay,2025-11,0.0,0.0,0.0,False,False
+Kar Hay,Mayo-Danay,2025-12,0.0,0.0,0.0,False,False
+Kolofata,Mayo-Sava,2024-01,0.0,0.25,2.0,False,False
+Kolofata,Mayo-Sava,2024-02,0.0,0.083,1.0,False,False
+Kolofata,Mayo-Sava,2024-03,0.0,0.083,1.0,False,False
+Kolofata,Mayo-Sava,2024-04,0.0,0.083,1.0,False,False
+Kolofata,Mayo-Sava,2024-05,0.0,0.0,0.0,False,False
+Kolofata,Mayo-Sava,2024-06,0.0,0.0,0.0,False,False
+Kolofata,Mayo-Sava,2024-07,0.0,0.0,0.0,False,False
+Kolofata,Mayo-Sava,2024-08,1.0,0.0,0.0,False,False
+Kolofata,Mayo-Sava,2024-09,3.0,0.083,1.0,True,False
+Kolofata,Mayo-Sava,2024-10,0.0,0.333,3.0,False,False
+Kolofata,Mayo-Sava,2024-11,0.0,0.333,3.0,False,False
+Kolofata,Mayo-Sava,2024-12,1.0,0.333,3.0,False,False
+Kolofata,Mayo-Sava,2025-01,0.0,0.417,3.0,False,False
+Kolofata,Mayo-Sava,2025-02,0.0,0.417,3.0,False,False
+Kolofata,Mayo-Sava,2025-03,0.0,0.417,3.0,False,False
+Kolofata,Mayo-Sava,2025-04,0.0,0.417,3.0,False,False
+Kolofata,Mayo-Sava,2025-05,0.0,0.417,3.0,False,False
+Kolofata,Mayo-Sava,2025-06,0.0,0.417,3.0,False,False
+Kolofata,Mayo-Sava,2025-07,0.0,0.417,3.0,False,False
+Kolofata,Mayo-Sava,2025-08,0.0,0.417,3.0,False,False
+Kolofata,Mayo-Sava,2025-09,0.0,0.333,3.0,False,False
+Kolofata,Mayo-Sava,2025-10,0.0,0.083,1.0,False,False
+Kolofata,Mayo-Sava,2025-11,0.0,0.083,1.0,False,False
+Kolofata,Mayo-Sava,2025-12,0.0,0.083,1.0,False,False
+Kousseri,Logone-et-Chari,2024-01,3.0,2.167,5.0,False,False
+Kousseri,Logone-et-Chari,2024-02,2.0,2.083,5.0,False,False
+Kousseri,Logone-et-Chari,2024-03,2.0,2.167,5.0,False,False
+Kousseri,Logone-et-Chari,2024-04,5.0,2.167,5.0,False,False
+Kousseri,Logone-et-Chari,2024-05,3.0,2.167,5.0,False,False
+Kousseri,Logone-et-Chari,2024-06,4.0,2.333,6.0,False,False
+Kousseri,Logone-et-Chari,2024-07,0.0,2.583,6.0,False,True
+Kousseri,Logone-et-Chari,2024-08,5.0,2.5,6.0,False,False
+Kousseri,Logone-et-Chari,2024-09,1.0,2.667,6.0,False,False
+Kousseri,Logone-et-Chari,2024-10,1.0,2.5,6.0,False,False
+Kousseri,Logone-et-Chari,2024-11,0.0,2.417,6.0,False,True
+Kousseri,Logone-et-Chari,2024-12,9.0,2.25,6.0,True,False
+Kousseri,Logone-et-Chari,2025-01,0.0,2.917,9.0,False,True
+Kousseri,Logone-et-Chari,2025-02,0.0,2.667,10.0,False,True
+Kousseri,Logone-et-Chari,2025-03,0.0,2.5,10.0,False,True
+Kousseri,Logone-et-Chari,2025-04,3.0,2.333,10.0,False,False
+Kousseri,Logone-et-Chari,2025-05,2.0,2.167,10.0,False,False
+Kousseri,Logone-et-Chari,2025-06,2.0,2.083,10.0,False,False
+Kousseri,Logone-et-Chari,2025-07,4.0,1.917,9.0,False,False
+Kousseri,Logone-et-Chari,2025-08,0.0,2.25,10.0,False,True
+Kousseri,Logone-et-Chari,2025-09,2.0,1.833,9.0,False,False
+Kousseri,Logone-et-Chari,2025-10,1.0,1.917,9.0,False,False
+Kousseri,Logone-et-Chari,2025-11,5.0,1.917,9.0,False,False
+Kousseri,Logone-et-Chari,2025-12,0.0,2.333,9.0,False,True
+Koza,Mayo-Tsanaga,2024-01,0.0,0.5,3.0,False,False
+Koza,Mayo-Tsanaga,2024-02,0.0,0.333,2.0,False,False
+Koza,Mayo-Tsanaga,2024-03,0.0,0.25,2.0,False,False
+Koza,Mayo-Tsanaga,2024-04,1.0,0.25,2.0,False,False
+Koza,Mayo-Tsanaga,2024-05,0.0,0.333,2.0,False,False
+Koza,Mayo-Tsanaga,2024-06,0.0,0.167,1.0,False,False
+Koza,Mayo-Tsanaga,2024-07,0.0,0.167,1.0,False,False
+Koza,Mayo-Tsanaga,2024-08,1.0,0.167,1.0,False,False
+Koza,Mayo-Tsanaga,2024-09,0.0,0.167,1.0,False,False
+Koza,Mayo-Tsanaga,2024-10,0.0,0.167,1.0,False,False
+Koza,Mayo-Tsanaga,2024-11,0.0,0.167,1.0,False,False
+Koza,Mayo-Tsanaga,2024-12,0.0,0.167,1.0,False,False
+Koza,Mayo-Tsanaga,2025-01,0.0,0.167,1.0,False,False
+Koza,Mayo-Tsanaga,2025-02,0.0,0.167,1.0,False,False
+Koza,Mayo-Tsanaga,2025-03,0.0,0.167,1.0,False,False
+Koza,Mayo-Tsanaga,2025-04,0.0,0.167,1.0,False,False
+Koza,Mayo-Tsanaga,2025-05,0.0,0.083,1.0,False,False
+Koza,Mayo-Tsanaga,2025-06,0.0,0.083,1.0,False,False
+Koza,Mayo-Tsanaga,2025-07,0.0,0.083,1.0,False,False
+Koza,Mayo-Tsanaga,2025-08,18.0,0.083,1.0,True,False
+Koza,Mayo-Tsanaga,2025-09,0.0,1.5,16.0,False,False
+Koza,Mayo-Tsanaga,2025-10,36.0,1.5,16.0,True,False
+Koza,Mayo-Tsanaga,2025-11,1.0,4.5,37.0,False,False
+Koza,Mayo-Tsanaga,2025-12,0.0,4.583,37.0,False,True
+Mada,Mayo-Sava,2024-01,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2024-02,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2024-03,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2024-04,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2024-05,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2024-06,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2024-07,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2024-08,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2024-09,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2024-10,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2024-11,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2024-12,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2025-01,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2025-02,0.0,0.0,0.0,False,False
+Mada,Mayo-Sava,2025-03,5.0,0.0,0.0,True,False
+Mada,Mayo-Sava,2025-04,0.0,0.417,4.0,False,False
+Mada,Mayo-Sava,2025-05,0.0,0.417,4.0,False,False
+Mada,Mayo-Sava,2025-06,0.0,0.417,4.0,False,False
+Mada,Mayo-Sava,2025-07,0.0,0.417,4.0,False,False
+Mada,Mayo-Sava,2025-08,0.0,0.417,4.0,False,False
+Mada,Mayo-Sava,2025-09,1.0,0.417,4.0,False,False
+Mada,Mayo-Sava,2025-10,0.0,0.5,5.0,False,False
+Mada,Mayo-Sava,2025-11,0.0,0.5,5.0,False,False
+Mada,Mayo-Sava,2025-12,0.0,0.5,5.0,False,False
+Maga,Mayo-Danay,2024-01,0.0,0.25,2.0,False,False
+Maga,Mayo-Danay,2024-02,0.0,0.25,2.0,False,False
+Maga,Mayo-Danay,2024-03,0.0,0.25,2.0,False,False
+Maga,Mayo-Danay,2024-04,0.0,0.167,1.0,False,False
+Maga,Mayo-Danay,2024-05,0.0,0.167,1.0,False,False
+Maga,Mayo-Danay,2024-06,0.0,0.083,1.0,False,False
+Maga,Mayo-Danay,2024-07,0.0,0.083,1.0,False,False
+Maga,Mayo-Danay,2024-08,0.0,0.083,1.0,False,False
+Maga,Mayo-Danay,2024-09,0.0,0.083,1.0,False,False
+Maga,Mayo-Danay,2024-10,0.0,0.083,1.0,False,False
+Maga,Mayo-Danay,2024-11,0.0,0.083,1.0,False,False
+Maga,Mayo-Danay,2024-12,0.0,0.0,0.0,False,False
+Maga,Mayo-Danay,2025-01,0.0,0.0,0.0,False,False
+Maga,Mayo-Danay,2025-02,0.0,0.0,0.0,False,False
+Maga,Mayo-Danay,2025-03,0.0,0.0,0.0,False,False
+Maga,Mayo-Danay,2025-04,0.0,0.0,0.0,False,False
+Maga,Mayo-Danay,2025-05,1.0,0.0,0.0,False,False
+Maga,Mayo-Danay,2025-06,0.0,0.083,1.0,False,False
+Maga,Mayo-Danay,2025-07,0.0,0.083,1.0,False,False
+Maga,Mayo-Danay,2025-08,0.0,0.083,1.0,False,False
+Maga,Mayo-Danay,2025-09,0.0,0.083,1.0,False,False
+Maga,Mayo-Danay,2025-10,0.0,0.083,1.0,False,False
+Maga,Mayo-Danay,2025-11,8.0,0.083,1.0,True,False
+Maga,Mayo-Danay,2025-12,0.0,0.75,7.0,False,False
+Makary,Logone-et-Chari,2024-01,0.0,0.75,4.0,False,False
+Makary,Logone-et-Chari,2024-02,0.0,0.667,4.0,False,False
+Makary,Logone-et-Chari,2024-03,0.0,0.417,3.0,False,False
+Makary,Logone-et-Chari,2024-04,0.0,0.417,3.0,False,False
+Makary,Logone-et-Chari,2024-05,0.0,0.333,3.0,False,False
+Makary,Logone-et-Chari,2024-06,0.0,0.083,1.0,False,False
+Makary,Logone-et-Chari,2024-07,0.0,0.083,1.0,False,False
+Makary,Logone-et-Chari,2024-08,0.0,0.083,1.0,False,False
+Makary,Logone-et-Chari,2024-09,0.0,0.083,1.0,False,False
+Makary,Logone-et-Chari,2024-10,0.0,0.083,1.0,False,False
+Makary,Logone-et-Chari,2024-11,0.0,0.0,0.0,False,False
+Makary,Logone-et-Chari,2024-12,0.0,0.0,0.0,False,False
+Makary,Logone-et-Chari,2025-01,0.0,0.0,0.0,False,False
+Makary,Logone-et-Chari,2025-02,0.0,0.0,0.0,False,False
+Makary,Logone-et-Chari,2025-03,0.0,0.0,0.0,False,False
+Makary,Logone-et-Chari,2025-04,0.0,0.0,0.0,False,False
+Makary,Logone-et-Chari,2025-05,0.0,0.0,0.0,False,False
+Makary,Logone-et-Chari,2025-06,0.0,0.0,0.0,False,False
+Makary,Logone-et-Chari,2025-07,1.0,0.0,0.0,False,False
+Makary,Logone-et-Chari,2025-08,0.0,0.083,1.0,False,False
+Makary,Logone-et-Chari,2025-09,0.0,0.083,1.0,False,False
+Makary,Logone-et-Chari,2025-10,0.0,0.083,1.0,False,False
+Makary,Logone-et-Chari,2025-11,0.0,0.083,1.0,False,False
+Makary,Logone-et-Chari,2025-12,0.0,0.083,1.0,False,False
+Maroua 1,Diamaré,2024-01,0.0,0.333,2.0,False,False
+Maroua 1,Diamaré,2024-02,0.0,0.333,2.0,False,False
+Maroua 1,Diamaré,2024-03,3.0,0.333,2.0,True,False
+Maroua 1,Diamaré,2024-04,0.0,0.583,3.0,False,False
+Maroua 1,Diamaré,2024-05,0.0,0.5,3.0,False,False
+Maroua 1,Diamaré,2024-06,0.0,0.5,3.0,False,False
+Maroua 1,Diamaré,2024-07,1.0,0.5,3.0,False,False
+Maroua 1,Diamaré,2024-08,1.0,0.583,3.0,False,False
+Maroua 1,Diamaré,2024-09,3.0,0.667,3.0,False,False
+Maroua 1,Diamaré,2024-10,2.0,0.75,4.0,False,False
+Maroua 1,Diamaré,2024-11,0.0,0.917,4.0,False,False
+Maroua 1,Diamaré,2024-12,1.0,0.917,4.0,False,False
+Maroua 1,Diamaré,2025-01,1.0,0.917,4.0,False,False
+Maroua 1,Diamaré,2025-02,1.0,1.0,4.0,False,False
+Maroua 1,Diamaré,2025-03,1.0,1.083,4.0,False,False
+Maroua 1,Diamaré,2025-04,0.0,0.917,3.0,False,False
+Maroua 1,Diamaré,2025-05,1.0,0.917,3.0,False,False
+Maroua 1,Diamaré,2025-06,0.0,1.0,3.0,False,False
+Maroua 1,Diamaré,2025-07,4.0,1.0,3.0,True,False
+Maroua 1,Diamaré,2025-08,1.0,1.25,4.0,False,False
+Maroua 1,Diamaré,2025-09,0.0,1.25,4.0,False,False
+Maroua 1,Diamaré,2025-10,0.0,1.0,4.0,False,False
+Maroua 1,Diamaré,2025-11,2.0,0.833,4.0,False,False
+Maroua 1,Diamaré,2025-12,8.0,1.0,4.0,True,False
+Maroua 2,Diamaré,2024-01,0.0,3.0,19.0,False,True
+Maroua 2,Diamaré,2024-02,0.0,1.5,10.0,False,False
+Maroua 2,Diamaré,2024-03,0.0,1.333,10.0,False,False
+Maroua 2,Diamaré,2024-04,0.0,0.75,7.0,False,False
+Maroua 2,Diamaré,2024-05,0.0,0.083,1.0,False,False
+Maroua 2,Diamaré,2024-06,4.0,0.083,1.0,True,False
+Maroua 2,Diamaré,2024-07,0.0,0.417,4.0,False,False
+Maroua 2,Diamaré,2024-08,0.0,0.417,4.0,False,False
+Maroua 2,Diamaré,2024-09,0.0,0.417,4.0,False,False
+Maroua 2,Diamaré,2024-10,0.0,0.417,4.0,False,False
+Maroua 2,Diamaré,2024-11,0.0,0.417,4.0,False,False
+Maroua 2,Diamaré,2024-12,0.0,0.333,4.0,False,False
+Maroua 2,Diamaré,2025-01,3.0,0.333,4.0,False,False
+Maroua 2,Diamaré,2025-02,4.0,0.583,5.0,False,False
+Maroua 2,Diamaré,2025-03,17.0,0.917,6.0,True,False
+Maroua 2,Diamaré,2025-04,11.0,2.333,17.0,False,False
+Maroua 2,Diamaré,2025-05,12.0,3.25,19.0,False,False
+Maroua 2,Diamaré,2025-06,1.0,4.25,21.0,False,False
+Maroua 2,Diamaré,2025-07,8.0,4.0,21.0,False,False
+Maroua 2,Diamaré,2025-08,9.0,4.667,21.0,False,False
+Maroua 2,Diamaré,2025-09,18.0,5.417,21.0,False,False
+Maroua 2,Diamaré,2025-10,8.0,6.917,24.0,False,False
+Maroua 2,Diamaré,2025-11,10.0,7.583,23.0,False,False
+Maroua 2,Diamaré,2025-12,15.0,8.417,22.0,False,False
+Maroua 3,Diamaré,2024-01,0.0,0.0,0.0,False,False
+Maroua 3,Diamaré,2024-02,0.0,0.0,0.0,False,False
+Maroua 3,Diamaré,2024-03,0.0,0.0,0.0,False,False
+Maroua 3,Diamaré,2024-04,0.0,0.0,0.0,False,False
+Maroua 3,Diamaré,2024-05,0.0,0.0,0.0,False,False
+Maroua 3,Diamaré,2024-06,0.0,0.0,0.0,False,False
+Maroua 3,Diamaré,2024-07,0.0,0.0,0.0,False,False
+Maroua 3,Diamaré,2024-08,0.0,0.0,0.0,False,False
+Maroua 3,Diamaré,2024-09,0.0,0.0,0.0,False,False
+Maroua 3,Diamaré,2024-10,9.0,0.0,0.0,True,False
+Maroua 3,Diamaré,2024-11,0.0,0.75,8.0,False,False
+Maroua 3,Diamaré,2024-12,0.0,0.75,8.0,False,False
+Maroua 3,Diamaré,2025-01,0.0,0.75,8.0,False,False
+Maroua 3,Diamaré,2025-02,0.0,0.75,8.0,False,False
+Maroua 3,Diamaré,2025-03,0.0,0.75,8.0,False,False
+Maroua 3,Diamaré,2025-04,0.0,0.75,8.0,False,False
+Maroua 3,Diamaré,2025-05,0.0,0.75,8.0,False,False
+Maroua 3,Diamaré,2025-06,0.0,0.75,8.0,False,False
+Maroua 3,Diamaré,2025-07,0.0,0.75,8.0,False,False
+Maroua 3,Diamaré,2025-08,0.0,0.75,8.0,False,False
+Maroua 3,Diamaré,2025-09,0.0,0.75,8.0,False,False
+Maroua 3,Diamaré,2025-10,2.0,0.75,8.0,False,False
+Maroua 3,Diamaré,2025-11,3.0,0.167,2.0,True,False
+Maroua 3,Diamaré,2025-12,1.0,0.417,3.0,False,False
+Meri,Diamaré,2024-01,0.0,0.0,0.0,False,False
+Meri,Diamaré,2024-02,0.0,0.0,0.0,False,False
+Meri,Diamaré,2024-03,0.0,0.0,0.0,False,False
+Meri,Diamaré,2024-04,0.0,0.0,0.0,False,False
+Meri,Diamaré,2024-05,0.0,0.0,0.0,False,False
+Meri,Diamaré,2024-06,0.0,0.0,0.0,False,False
+Meri,Diamaré,2024-07,6.0,0.0,0.0,True,False
+Meri,Diamaré,2024-08,0.0,0.5,5.0,False,False
+Meri,Diamaré,2024-09,0.0,0.5,5.0,False,False
+Meri,Diamaré,2024-10,0.0,0.5,5.0,False,False
+Meri,Diamaré,2024-11,0.0,0.5,5.0,False,False
+Meri,Diamaré,2024-12,0.0,0.5,5.0,False,False
+Meri,Diamaré,2025-01,0.0,0.5,5.0,False,False
+Meri,Diamaré,2025-02,0.0,0.5,5.0,False,False
+Meri,Diamaré,2025-03,0.0,0.5,5.0,False,False
+Meri,Diamaré,2025-04,0.0,0.5,5.0,False,False
+Meri,Diamaré,2025-05,0.0,0.5,5.0,False,False
+Meri,Diamaré,2025-06,0.0,0.5,5.0,False,False
+Meri,Diamaré,2025-07,0.0,0.5,5.0,False,False
+Meri,Diamaré,2025-08,0.0,0.0,0.0,False,False
+Meri,Diamaré,2025-09,0.0,0.0,0.0,False,False
+Meri,Diamaré,2025-10,0.0,0.0,0.0,False,False
+Meri,Diamaré,2025-11,2.0,0.0,0.0,False,False
+Meri,Diamaré,2025-12,2.0,0.167,2.0,False,False
+Mindif,Mayo-Kani,2024-01,0.0,0.167,1.0,False,False
+Mindif,Mayo-Kani,2024-02,0.0,0.167,1.0,False,False
+Mindif,Mayo-Kani,2024-03,0.0,0.167,1.0,False,False
+Mindif,Mayo-Kani,2024-04,0.0,0.167,1.0,False,False
+Mindif,Mayo-Kani,2024-05,0.0,0.167,1.0,False,False
+Mindif,Mayo-Kani,2024-06,0.0,0.083,1.0,False,False
+Mindif,Mayo-Kani,2024-07,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2024-08,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2024-09,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2024-10,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2024-11,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2024-12,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2025-01,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2025-02,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2025-03,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2025-04,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2025-05,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2025-06,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2025-07,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2025-08,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2025-09,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2025-10,0.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2025-11,1.0,0.0,0.0,False,False
+Mindif,Mayo-Kani,2025-12,1.0,0.083,1.0,False,False
+Mogode,Mayo-Tsanaga,2024-01,0.0,0.5,3.0,False,False
+Mogode,Mayo-Tsanaga,2024-02,1.0,0.333,3.0,False,False
+Mogode,Mayo-Tsanaga,2024-03,0.0,0.417,3.0,False,False
+Mogode,Mayo-Tsanaga,2024-04,0.0,0.417,3.0,False,False
+Mogode,Mayo-Tsanaga,2024-05,0.0,0.417,3.0,False,False
+Mogode,Mayo-Tsanaga,2024-06,0.0,0.25,2.0,False,False
+Mogode,Mayo-Tsanaga,2024-07,0.0,0.25,2.0,False,False
+Mogode,Mayo-Tsanaga,2024-08,0.0,0.25,2.0,False,False
+Mogode,Mayo-Tsanaga,2024-09,0.0,0.083,1.0,False,False
+Mogode,Mayo-Tsanaga,2024-10,0.0,0.083,1.0,False,False
+Mogode,Mayo-Tsanaga,2024-11,1.0,0.083,1.0,False,False
+Mogode,Mayo-Tsanaga,2024-12,0.0,0.167,1.0,False,False
+Mogode,Mayo-Tsanaga,2025-01,0.0,0.167,1.0,False,False
+Mogode,Mayo-Tsanaga,2025-02,0.0,0.167,1.0,False,False
+Mogode,Mayo-Tsanaga,2025-03,0.0,0.083,1.0,False,False
+Mogode,Mayo-Tsanaga,2025-04,0.0,0.083,1.0,False,False
+Mogode,Mayo-Tsanaga,2025-05,0.0,0.083,1.0,False,False
+Mogode,Mayo-Tsanaga,2025-06,1.0,0.083,1.0,False,False
+Mogode,Mayo-Tsanaga,2025-07,1.0,0.167,1.0,False,False
+Mogode,Mayo-Tsanaga,2025-08,2.0,0.25,2.0,False,False
+Mogode,Mayo-Tsanaga,2025-09,1.0,0.417,2.0,False,False
+Mogode,Mayo-Tsanaga,2025-10,0.0,0.5,2.0,False,False
+Mogode,Mayo-Tsanaga,2025-11,0.0,0.5,2.0,False,False
+Mogode,Mayo-Tsanaga,2025-12,0.0,0.417,2.0,False,False
+Mokolo,Mayo-Tsanaga,2024-01,9.0,7.167,16.0,False,False
+Mokolo,Mayo-Tsanaga,2024-02,5.0,7.417,16.0,False,False
+Mokolo,Mayo-Tsanaga,2024-03,3.0,7.0,15.0,False,False
+Mokolo,Mayo-Tsanaga,2024-04,5.0,6.833,16.0,False,False
+Mokolo,Mayo-Tsanaga,2024-05,8.0,6.833,16.0,False,False
+Mokolo,Mayo-Tsanaga,2024-06,3.0,6.417,14.0,False,False
+Mokolo,Mayo-Tsanaga,2024-07,7.0,5.917,14.0,False,False
+Mokolo,Mayo-Tsanaga,2024-08,4.0,5.333,10.0,False,False
+Mokolo,Mayo-Tsanaga,2024-09,4.0,5.333,10.0,False,False
+Mokolo,Mayo-Tsanaga,2024-10,3.0,5.167,10.0,False,False
+Mokolo,Mayo-Tsanaga,2024-11,2.0,4.75,9.0,False,False
+Mokolo,Mayo-Tsanaga,2024-12,10.0,4.667,10.0,False,False
+Mokolo,Mayo-Tsanaga,2025-01,3.0,5.25,11.0,False,False
+Mokolo,Mayo-Tsanaga,2025-02,1.0,4.75,10.0,False,False
+Mokolo,Mayo-Tsanaga,2025-03,7.0,4.417,11.0,False,False
+Mokolo,Mayo-Tsanaga,2025-04,2.0,4.75,11.0,False,False
+Mokolo,Mayo-Tsanaga,2025-05,2.0,4.5,11.0,False,False
+Mokolo,Mayo-Tsanaga,2025-06,0.0,4.0,10.0,False,True
+Mokolo,Mayo-Tsanaga,2025-07,0.0,3.75,11.0,False,True
+Mokolo,Mayo-Tsanaga,2025-08,2.0,3.167,10.0,False,False
+Mokolo,Mayo-Tsanaga,2025-09,5.0,3.0,10.0,False,False
+Mokolo,Mayo-Tsanaga,2025-10,3.0,3.083,11.0,False,False
+Mokolo,Mayo-Tsanaga,2025-11,3.0,3.083,11.0,False,False
+Mokolo,Mayo-Tsanaga,2025-12,2.0,3.167,11.0,False,False
+Mora,Mayo-Sava,2024-01,0.0,0.0,0.0,False,False
+Mora,Mayo-Sava,2024-02,0.0,0.0,0.0,False,False
+Mora,Mayo-Sava,2024-03,0.0,0.0,0.0,False,False
+Mora,Mayo-Sava,2024-04,0.0,0.0,0.0,False,False
+Mora,Mayo-Sava,2024-05,0.0,0.0,0.0,False,False
+Mora,Mayo-Sava,2024-06,0.0,0.0,0.0,False,False
+Mora,Mayo-Sava,2024-07,0.0,0.0,0.0,False,False
+Mora,Mayo-Sava,2024-08,0.0,0.0,0.0,False,False
+Mora,Mayo-Sava,2024-09,0.0,0.0,0.0,False,False
+Mora,Mayo-Sava,2024-10,1.0,0.0,0.0,False,False
+Mora,Mayo-Sava,2024-11,0.0,0.083,1.0,False,False
+Mora,Mayo-Sava,2024-12,0.0,0.083,1.0,False,False
+Mora,Mayo-Sava,2025-01,0.0,0.083,1.0,False,False
+Mora,Mayo-Sava,2025-02,0.0,0.083,1.0,False,False
+Mora,Mayo-Sava,2025-03,0.0,0.083,1.0,False,False
+Mora,Mayo-Sava,2025-04,0.0,0.083,1.0,False,False
+Mora,Mayo-Sava,2025-05,0.0,0.083,1.0,False,False
+Mora,Mayo-Sava,2025-06,0.0,0.083,1.0,False,False
+Mora,Mayo-Sava,2025-07,0.0,0.083,1.0,False,False
+Mora,Mayo-Sava,2025-08,0.0,0.083,1.0,False,False
+Mora,Mayo-Sava,2025-09,0.0,0.083,1.0,False,False
+Mora,Mayo-Sava,2025-10,9.0,0.083,1.0,True,False
+Mora,Mayo-Sava,2025-11,0.0,0.75,8.0,False,False
+Mora,Mayo-Sava,2025-12,0.0,0.75,8.0,False,False
+Moulvoudaye,Mayo-Kani,2024-01,0.0,0.083,1.0,False,False
+Moulvoudaye,Mayo-Kani,2024-02,0.0,0.083,1.0,False,False
+Moulvoudaye,Mayo-Kani,2024-03,0.0,0.083,1.0,False,False
+Moulvoudaye,Mayo-Kani,2024-04,2.0,0.083,1.0,False,False
+Moulvoudaye,Mayo-Kani,2024-05,2.0,0.25,2.0,False,False
+Moulvoudaye,Mayo-Kani,2024-06,0.0,0.417,3.0,False,False
+Moulvoudaye,Mayo-Kani,2024-07,0.0,0.417,3.0,False,False
+Moulvoudaye,Mayo-Kani,2024-08,0.0,0.333,3.0,False,False
+Moulvoudaye,Mayo-Kani,2024-09,0.0,0.333,3.0,False,False
+Moulvoudaye,Mayo-Kani,2024-10,0.0,0.333,3.0,False,False
+Moulvoudaye,Mayo-Kani,2024-11,0.0,0.333,3.0,False,False
+Moulvoudaye,Mayo-Kani,2024-12,0.0,0.333,3.0,False,False
+Moulvoudaye,Mayo-Kani,2025-01,1.0,0.333,3.0,False,False
+Moulvoudaye,Mayo-Kani,2025-02,0.0,0.417,3.0,False,False
+Moulvoudaye,Mayo-Kani,2025-03,0.0,0.417,3.0,False,False
+Moulvoudaye,Mayo-Kani,2025-04,0.0,0.417,3.0,False,False
+Moulvoudaye,Mayo-Kani,2025-05,1.0,0.25,2.0,False,False
+Moulvoudaye,Mayo-Kani,2025-06,0.0,0.167,1.0,False,False
+Moulvoudaye,Mayo-Kani,2025-07,0.0,0.167,1.0,False,False
+Moulvoudaye,Mayo-Kani,2025-08,0.0,0.167,1.0,False,False
+Moulvoudaye,Mayo-Kani,2025-09,0.0,0.167,1.0,False,False
+Moulvoudaye,Mayo-Kani,2025-10,0.0,0.167,1.0,False,False
+Moulvoudaye,Mayo-Kani,2025-11,0.0,0.167,1.0,False,False
+Moulvoudaye,Mayo-Kani,2025-12,0.0,0.167,1.0,False,False
+Moutourwa,Mayo-Kani,2024-01,0.0,0.25,2.0,False,False
+Moutourwa,Mayo-Kani,2024-02,0.0,0.25,2.0,False,False
+Moutourwa,Mayo-Kani,2024-03,0.0,0.167,2.0,False,False
+Moutourwa,Mayo-Kani,2024-04,0.0,0.0,0.0,False,False
+Moutourwa,Mayo-Kani,2024-05,1.0,0.0,0.0,False,False
+Moutourwa,Mayo-Kani,2024-06,1.0,0.083,1.0,False,False
+Moutourwa,Mayo-Kani,2024-07,0.0,0.167,1.0,False,False
+Moutourwa,Mayo-Kani,2024-08,9.0,0.167,1.0,True,False
+Moutourwa,Mayo-Kani,2024-09,0.0,0.917,8.0,False,False
+Moutourwa,Mayo-Kani,2024-10,0.0,0.917,8.0,False,False
+Moutourwa,Mayo-Kani,2024-11,0.0,0.917,8.0,False,False
+Moutourwa,Mayo-Kani,2024-12,0.0,0.917,8.0,False,False
+Moutourwa,Mayo-Kani,2025-01,10.0,0.917,8.0,True,False
+Moutourwa,Mayo-Kani,2025-02,0.0,1.75,12.0,False,False
+Moutourwa,Mayo-Kani,2025-03,2.0,1.75,12.0,False,False
+Moutourwa,Mayo-Kani,2025-04,3.0,1.917,12.0,False,False
+Moutourwa,Mayo-Kani,2025-05,0.0,2.167,12.0,False,True
+Moutourwa,Mayo-Kani,2025-06,0.0,2.083,12.0,False,True
+Moutourwa,Mayo-Kani,2025-07,0.0,2.0,13.0,False,True
+Moutourwa,Mayo-Kani,2025-08,0.0,2.0,13.0,False,True
+Moutourwa,Mayo-Kani,2025-09,0.0,1.25,10.0,False,False
+Moutourwa,Mayo-Kani,2025-10,0.0,1.25,10.0,False,False
+Moutourwa,Mayo-Kani,2025-11,3.0,1.25,10.0,False,False
+Moutourwa,Mayo-Kani,2025-12,1.0,1.5,10.0,False,False
+Mozogo,Mayo-Tsanaga,2024-01,0.0,0.75,5.0,False,False
+Mozogo,Mayo-Tsanaga,2024-02,0.0,0.667,5.0,False,False
+Mozogo,Mayo-Tsanaga,2024-03,0.0,0.667,5.0,False,False
+Mozogo,Mayo-Tsanaga,2024-04,1.0,0.667,5.0,False,False
+Mozogo,Mayo-Tsanaga,2024-05,0.0,0.583,5.0,False,False
+Mozogo,Mayo-Tsanaga,2024-06,0.0,0.583,5.0,False,False
+Mozogo,Mayo-Tsanaga,2024-07,0.0,0.583,5.0,False,False
+Mozogo,Mayo-Tsanaga,2024-08,0.0,0.167,1.0,False,False
+Mozogo,Mayo-Tsanaga,2024-09,0.0,0.083,1.0,False,False
+Mozogo,Mayo-Tsanaga,2024-10,0.0,0.083,1.0,False,False
+Mozogo,Mayo-Tsanaga,2024-11,0.0,0.083,1.0,False,False
+Mozogo,Mayo-Tsanaga,2024-12,0.0,0.083,1.0,False,False
+Mozogo,Mayo-Tsanaga,2025-01,1.0,0.083,1.0,False,False
+Mozogo,Mayo-Tsanaga,2025-02,0.0,0.167,1.0,False,False
+Mozogo,Mayo-Tsanaga,2025-03,0.0,0.167,1.0,False,False
+Mozogo,Mayo-Tsanaga,2025-04,0.0,0.167,1.0,False,False
+Mozogo,Mayo-Tsanaga,2025-05,1.0,0.083,1.0,False,False
+Mozogo,Mayo-Tsanaga,2025-06,0.0,0.167,1.0,False,False
+Mozogo,Mayo-Tsanaga,2025-07,0.0,0.167,1.0,False,False
+Mozogo,Mayo-Tsanaga,2025-08,0.0,0.167,1.0,False,False
+Mozogo,Mayo-Tsanaga,2025-09,0.0,0.167,1.0,False,False
+Mozogo,Mayo-Tsanaga,2025-10,0.0,0.167,1.0,False,False
+Mozogo,Mayo-Tsanaga,2025-11,0.0,0.167,1.0,False,False
+Mozogo,Mayo-Tsanaga,2025-12,0.0,0.167,1.0,False,False
+Pette,Diamaré,2024-01,0.0,0.083,1.0,False,False
+Pette,Diamaré,2024-02,0.0,0.083,1.0,False,False
+Pette,Diamaré,2024-03,1.0,0.083,1.0,False,False
+Pette,Diamaré,2024-04,0.0,0.167,1.0,False,False
+Pette,Diamaré,2024-05,0.0,0.083,1.0,False,False
+Pette,Diamaré,2024-06,0.0,0.083,1.0,False,False
+Pette,Diamaré,2024-07,0.0,0.083,1.0,False,False
+Pette,Diamaré,2024-08,0.0,0.083,1.0,False,False
+Pette,Diamaré,2024-09,0.0,0.083,1.0,False,False
+Pette,Diamaré,2024-10,0.0,0.083,1.0,False,False
+Pette,Diamaré,2024-11,0.0,0.083,1.0,False,False
+Pette,Diamaré,2024-12,0.0,0.083,1.0,False,False
+Pette,Diamaré,2025-01,0.0,0.083,1.0,False,False
+Pette,Diamaré,2025-02,0.0,0.083,1.0,False,False
+Pette,Diamaré,2025-03,0.0,0.083,1.0,False,False
+Pette,Diamaré,2025-04,0.0,0.0,0.0,False,False
+Pette,Diamaré,2025-05,0.0,0.0,0.0,False,False
+Pette,Diamaré,2025-06,0.0,0.0,0.0,False,False
+Pette,Diamaré,2025-07,0.0,0.0,0.0,False,False
+Pette,Diamaré,2025-08,0.0,0.0,0.0,False,False
+Pette,Diamaré,2025-09,0.0,0.0,0.0,False,False
+Pette,Diamaré,2025-10,0.0,0.0,0.0,False,False
+Pette,Diamaré,2025-11,0.0,0.0,0.0,False,False
+Pette,Diamaré,2025-12,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2024-01,0.0,0.083,1.0,False,False
+Roua,Mayo-Tsanaga,2024-02,0.0,0.083,1.0,False,False
+Roua,Mayo-Tsanaga,2024-03,0.0,0.083,1.0,False,False
+Roua,Mayo-Tsanaga,2024-04,0.0,0.083,1.0,False,False
+Roua,Mayo-Tsanaga,2024-05,0.0,0.083,1.0,False,False
+Roua,Mayo-Tsanaga,2024-06,0.0,0.083,1.0,False,False
+Roua,Mayo-Tsanaga,2024-07,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2024-08,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2024-09,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2024-10,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2024-11,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2024-12,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2025-01,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2025-02,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2025-03,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2025-04,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2025-05,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2025-06,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2025-07,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2025-08,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2025-09,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2025-10,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2025-11,0.0,0.0,0.0,False,False
+Roua,Mayo-Tsanaga,2025-12,0.0,0.0,0.0,False,False
+Tokombere,Mayo-Sava,2024-01,3.0,2.0,5.0,False,False
+Tokombere,Mayo-Sava,2024-02,11.0,1.917,5.0,True,False
+Tokombere,Mayo-Sava,2024-03,2.0,2.833,10.0,False,False
+Tokombere,Mayo-Sava,2024-04,2.0,2.917,10.0,False,False
+Tokombere,Mayo-Sava,2024-05,8.0,2.833,10.0,False,False
+Tokombere,Mayo-Sava,2024-06,4.0,3.167,11.0,False,False
+Tokombere,Mayo-Sava,2024-07,2.0,3.333,11.0,False,False
+Tokombere,Mayo-Sava,2024-08,0.0,3.417,11.0,False,True
+Tokombere,Mayo-Sava,2024-09,1.0,3.333,11.0,False,False
+Tokombere,Mayo-Sava,2024-10,3.0,3.167,11.0,False,False
+Tokombere,Mayo-Sava,2024-11,8.0,3.25,11.0,False,False
+Tokombere,Mayo-Sava,2024-12,0.0,3.833,12.0,False,True
+Tokombere,Mayo-Sava,2025-01,0.0,3.667,13.0,False,True
+Tokombere,Mayo-Sava,2025-02,2.0,3.417,13.0,False,False
+Tokombere,Mayo-Sava,2025-03,0.0,2.667,10.0,False,True
+Tokombere,Mayo-Sava,2025-04,1.0,2.5,10.0,False,False
+Tokombere,Mayo-Sava,2025-05,1.0,2.417,10.0,False,False
+Tokombere,Mayo-Sava,2025-06,1.0,1.833,8.0,False,False
+Tokombere,Mayo-Sava,2025-07,0.0,1.583,8.0,False,False
+Tokombere,Mayo-Sava,2025-08,0.0,1.417,8.0,False,False
+Tokombere,Mayo-Sava,2025-09,5.0,1.417,8.0,False,False
+Tokombere,Mayo-Sava,2025-10,2.0,1.75,9.0,False,False
+Tokombere,Mayo-Sava,2025-11,1.0,1.667,9.0,False,False
+Tokombere,Mayo-Sava,2025-12,0.0,1.083,5.0,False,False
+Vele,Mayo-Danay,2024-01,0.0,0.167,1.0,False,False
+Vele,Mayo-Danay,2024-02,1.0,0.167,1.0,False,False
+Vele,Mayo-Danay,2024-03,0.0,0.25,2.0,False,False
+Vele,Mayo-Danay,2024-04,0.0,0.167,1.0,False,False
+Vele,Mayo-Danay,2024-05,0.0,0.167,1.0,False,False
+Vele,Mayo-Danay,2024-06,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2024-07,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2024-08,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2024-09,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2024-10,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2024-11,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2024-12,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2025-01,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2025-02,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2025-03,1.0,0.0,0.0,False,False
+Vele,Mayo-Danay,2025-04,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2025-05,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2025-06,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2025-07,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2025-08,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2025-09,0.0,0.083,1.0,False,False
+Vele,Mayo-Danay,2025-10,9.0,0.083,1.0,True,False
+Vele,Mayo-Danay,2025-11,0.0,0.833,8.0,False,False
+Vele,Mayo-Danay,2025-12,0.0,0.833,8.0,False,False
+Yagoua,Mayo-Danay,2024-01,1.0,4.667,9.0,False,False
+Yagoua,Mayo-Danay,2024-02,1.0,4.417,10.0,False,False
+Yagoua,Mayo-Danay,2024-03,1.0,4.333,10.0,False,False
+Yagoua,Mayo-Danay,2024-04,0.0,4.333,10.0,False,True
+Yagoua,Mayo-Danay,2024-05,0.0,3.833,10.0,False,True
+Yagoua,Mayo-Danay,2024-06,0.0,3.25,10.0,False,True
+Yagoua,Mayo-Danay,2024-07,0.0,2.667,9.0,False,True
+Yagoua,Mayo-Danay,2024-08,0.0,2.167,9.0,False,True
+Yagoua,Mayo-Danay,2024-09,2.0,1.75,8.0,False,False
+Yagoua,Mayo-Danay,2024-10,0.0,1.583,8.0,False,False
+Yagoua,Mayo-Danay,2024-11,4.0,1.083,6.0,False,False
+Yagoua,Mayo-Danay,2024-12,0.0,0.917,4.0,False,False
+Yagoua,Mayo-Danay,2025-01,0.0,0.75,4.0,False,False
+Yagoua,Mayo-Danay,2025-02,2.0,0.667,4.0,False,False
+Yagoua,Mayo-Danay,2025-03,5.0,0.75,4.0,True,False
+Yagoua,Mayo-Danay,2025-04,2.0,1.083,6.0,False,False
+Yagoua,Mayo-Danay,2025-05,5.0,1.25,6.0,False,False
+Yagoua,Mayo-Danay,2025-06,7.0,1.667,7.0,False,False
+Yagoua,Mayo-Danay,2025-07,5.0,2.25,9.0,False,False
+Yagoua,Mayo-Danay,2025-08,5.0,2.667,9.0,False,False
+Yagoua,Mayo-Danay,2025-09,4.0,3.083,9.0,False,False
+Yagoua,Mayo-Danay,2025-10,7.0,3.25,9.0,False,False
+Yagoua,Mayo-Danay,2025-11,0.0,3.833,9.0,False,True
+Yagoua,Mayo-Danay,2025-12,2.0,3.5,10.0,False,False

@@ -1,0 +1,73 @@
+model,comparator,h,DM_stat,p_value
+XGBoost (tuned),Naive,1,1.2605,0.2124
+XGBoost (tuned),Naive,2,1.6655,0.101
+XGBoost (tuned),Naive,3,1.0357,0.3045
+XGBoost (tuned),Naive,4,0.3716,0.7115
+XGBoost (tuned),Seasonal naive,1,-3.2822,0.0017
+XGBoost (tuned),Seasonal naive,2,-2.2656,0.0271
+XGBoost (tuned),Seasonal naive,3,-1.6275,0.1089
+XGBoost (tuned),Seasonal naive,4,-2.1578,0.035
+XGBoost (tuned),Moving average (8 wk),1,3.4721,0.001
+XGBoost (tuned),Moving average (8 wk),2,3.0571,0.0033
+XGBoost (tuned),Moving average (8 wk),3,2.5669,0.0128
+XGBoost (tuned),Moving average (8 wk),4,1.8647,0.0671
+XGBoost (tuned),ETS,1,4.2764,0.0001
+XGBoost (tuned),ETS,2,3.2842,0.0017
+XGBoost (tuned),ETS,3,2.5378,0.0138
+XGBoost (tuned),ETS,4,1.7581,0.0838
+XGBoost (tuned),ARIMA,1,4.1048,0.0001
+XGBoost (tuned),ARIMA,2,3.1628,0.0025
+XGBoost (tuned),ARIMA,3,2.4832,0.0158
+XGBoost (tuned),ARIMA,4,1.7188,0.0908
+XGBoost (tuned),Negative binomial GLM,1,2.5698,0.0127
+XGBoost (tuned),Negative binomial GLM,2,1.6282,0.1087
+XGBoost (tuned),Negative binomial GLM,3,1.0883,0.2808
+XGBoost (tuned),Negative binomial GLM,4,-0.7423,0.4608
+XGBoost (tuned),XGBoost (default),1,1.5008,0.1387
+XGBoost (tuned),XGBoost (default),2,2.7503,0.0079
+XGBoost (tuned),XGBoost (default),3,2.1944,0.0321
+XGBoost (tuned),XGBoost (default),4,-1.7136,0.0918
+XGBoost (tuned),LightGBM (default),1,2.0117,0.0488
+XGBoost (tuned),LightGBM (default),2,0.0095,0.9924
+XGBoost (tuned),LightGBM (default),3,1.3243,0.1904
+XGBoost (tuned),LightGBM (default),4,-1.5614,0.1237
+XGBoost (tuned),LightGBM (tuned),1,5.361,0.0
+XGBoost (tuned),LightGBM (tuned),2,3.391,0.0012
+XGBoost (tuned),LightGBM (tuned),3,2.9336,0.0047
+XGBoost (tuned),LightGBM (tuned),4,1.924,0.0591
+LightGBM (tuned),Naive,1,-0.759,0.4508
+LightGBM (tuned),Naive,2,-0.0128,0.9898
+LightGBM (tuned),Naive,3,-0.3988,0.6915
+LightGBM (tuned),Naive,4,-0.6372,0.5264
+LightGBM (tuned),Seasonal naive,1,-4.5689,0.0
+LightGBM (tuned),Seasonal naive,2,-3.3725,0.0013
+LightGBM (tuned),Seasonal naive,3,-3.3012,0.0016
+LightGBM (tuned),Seasonal naive,4,-3.0689,0.0032
+LightGBM (tuned),Moving average (8 wk),1,1.2033,0.2336
+LightGBM (tuned),Moving average (8 wk),2,1.9317,0.0581
+LightGBM (tuned),Moving average (8 wk),3,1.7371,0.0875
+LightGBM (tuned),Moving average (8 wk),4,1.6078,0.1131
+LightGBM (tuned),ETS,1,1.7099,0.0924
+LightGBM (tuned),ETS,2,2.2195,0.0302
+LightGBM (tuned),ETS,3,1.65,0.1042
+LightGBM (tuned),ETS,4,1.3962,0.1678
+LightGBM (tuned),ARIMA,1,1.5602,0.124
+LightGBM (tuned),ARIMA,2,2.0007,0.05
+LightGBM (tuned),ARIMA,3,1.5342,0.1302
+LightGBM (tuned),ARIMA,4,1.3189,0.1922
+LightGBM (tuned),Negative binomial GLM,1,-2.0803,0.0418
+LightGBM (tuned),Negative binomial GLM,2,-1.5232,0.133
+LightGBM (tuned),Negative binomial GLM,3,-2.0441,0.0453
+LightGBM (tuned),Negative binomial GLM,4,-2.7342,0.0082
+LightGBM (tuned),XGBoost (default),1,-4.9498,0.0
+LightGBM (tuned),XGBoost (default),2,-2.5917,0.012
+LightGBM (tuned),XGBoost (default),3,-2.1392,0.0365
+LightGBM (tuned),XGBoost (default),4,-3.6809,0.0005
+LightGBM (tuned),XGBoost (tuned),1,-5.361,0.0
+LightGBM (tuned),XGBoost (tuned),2,-3.391,0.0012
+LightGBM (tuned),XGBoost (tuned),3,-2.9336,0.0047
+LightGBM (tuned),XGBoost (tuned),4,-1.924,0.0591
+LightGBM (tuned),LightGBM (default),1,-3.961,0.0002
+LightGBM (tuned),LightGBM (default),2,-3.2961,0.0016
+LightGBM (tuned),LightGBM (default),3,-2.4626,0.0167
+LightGBM (tuned),LightGBM (default),4,-1.9637,0.0542
