@@ -37,7 +37,6 @@ python tools/build_revision.py && python tools/build_letters.py && python tools/
 | `tests/` | Unit tests verifying that no predictor of week *t* uses *y<sub>t</sub>* or later values |
 | `results/` | Generated tables (CSV), figures (PNG/TIFF) and `summary.json` |
 | `tools/` | Tracked-changes engine and scripts that build the revised manuscript and letters |
-| `paper/revision1/` | `Paper_Revision1_marked.docx` (track changes), `Paper_Revision1.docx` (clean), response letter, cover letter, figures Fig1–Fig10 (TIFF) and Supporting Information (S1 Data 2018–2025, S1–S18 Tables, S1–S2 Figs, TRIPOD+AI checklist) |
 
 ## Data
 
