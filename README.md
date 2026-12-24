@@ -1,86 +1,76 @@
 # Forecasting weekly reported neonatal deaths from routine HMIS data — Far North Cameroon
 
-Code, data and manuscript files for *“Machine learning forecasting of weekly reported neonatal deaths from
-routine HMIS data in Far North Cameroon: a temporally validated comparison of XGBoost, LightGBM and
-conventional time-series benchmarks”*
+Data and complete code for the article *“Machine learning forecasting of weekly reported neonatal deaths from
+routine HMIS data in Far North Cameroon: a temporally validated comparison of XGBoost, LightGBM and conventional
+time-series benchmarks”* (PLOS Global Public Health, manuscript PGPH-D-26-02192).
 
-Authors: Isaac Touza (ORCID 0009-0003-6288-9458, corresponding), Faraï Lossou Raihana (0009-0000-2599-9584),
-Guidedi Kaladzavi (0000-0002-8414-214X).
+Authors: Isaac Touza (ORCID 0009-0003-6288-9458, corresponding author, isaac_touza@outlook.fr),
+Faraï Lossou Raihana (0009-0000-2599-9584), Guidedi Kaladzavi (0000-0002-8414-214X) — University of Maroua, Cameroon.
 
-## Reproduce everything
+All author-generated code is released under the MIT licence (see `LICENSE`). A versioned, citable archive of this
+repository is deposited on Zenodo (see `CITATION.cff`; the DOI is given in the article's Data Availability statement).
+
+## Requirements
+
+Python ≥ 3.10.
 
 ```bash
 pip install -r requirements.txt
 ```
 
-```bash
-python run_pipeline.py        # ~4 min; writes results/tables, results/figures, results/summary.json
-```
+## Reproduce all results
 
 ```bash
-python -m pytest -q tests     # leakage guards
+python run_pipeline.py --all
 ```
 
+This runs, in order: the main analysis (2018–2023), the covariate sensitivity analysis, the district-level analyses,
+the external temporal validation on 2024–2025, the annual re-training sensitivity analysis, and Figures 1–2
+(about 15–20 minutes on a laptop). Every table, figure and number of the article is written to `results/`
+(`tables/` as CSV, `figures/` as PNG and 300-dpi TIFF, and JSON summaries). The analyses are deterministic
+(random seed 42).
+
+`python run_pipeline.py` alone runs only the main analysis (about 4 minutes).
+
 ```bash
-python tools/build_revision.py && python tools/build_letters.py && python tools/build_supporting.py
+python -m pytest -q tests     # guards against target leakage (no predictor of week t uses y_t or later values)
 ```
+
+| Step | Command | Outputs in the article |
+|---|---|---|
+| Main analysis | `python run_pipeline.py` | Tables 3–5, Figs 3–8, S1–S8 and S18 Tables, S1–S2 Figs |
+| Covariates (malaria, climate) | `python -m nnm_forecast.covariate_analysis` | S9 Table |
+| District-level analyses | `python -m nnm_forecast.district` | Table 6, Fig 9, S10–S13 Tables |
+| External validation 2024–2025 | `python -m nnm_forecast.external_validation` | Table 7, Fig 10, S14–S17 Tables |
+| Annual re-training (2018–2024 → 2025) | `python -m nnm_forecast.retrain_2024` | S19 Table |
+| Study-area map | `python -m nnm_forecast.maps` | Fig 1 |
+| Pipeline diagram | `python -m nnm_forecast.fig_pipeline` | Fig 2 |
 
 ## Repository layout
 
 | Path | Content |
 |---|---|
-| `data and code/5ans.xls` | Raw DHIS-Minsante-CM extract: weekly reported neonatal deaths, 32 districts, 2018-W01 to 2023-W52 |
-| `data and code/xgboost.ipynb` | Original (first-submission) notebook, kept unchanged for transparency |
-| `nnm_forecast/` | Python package: data quality, past-only features, models, evaluation, plots, pipeline |
-| `run_pipeline.py` | One-command reproduction of all results |
-| `notebooks/analysis_revision1.ipynb` | Executed walk-through of the revised analysis |
-| `tests/` | Unit tests verifying that no predictor of week *t* uses *y<sub>t</sub>* or later values |
-| `results/` | Generated tables (CSV), figures (PNG/TIFF) and `summary.json` |
-| `tools/` | Tracked-changes engine and scripts that build the revised manuscript and letters |
+| `data and code/5ans.xls` | DHIS-Minsante-CM extract used for development: weekly reported neonatal deaths, 32 districts, 2018–2023 |
+| `data and code/Deces_neonatals_hebdo_districts_2018-2025.xlsx` | Extract of 9 November 2026, 2018–2025 (2018–2023 identical to `5ans.xls`; from 2024, early + late neonatal deaths summed); 2024–2025 used only for external validation |
+| `data and code/covariates/` | Monthly malaria cases (DHIS2), regional climate series (CHIRPS v3, ERA5-Land) and boundary files |
+| `data and code/xgboost.ipynb` | Notebook of the first submission, kept unchanged for transparency (its rolling means included the predicted week) |
+| `nnm_forecast/` | Python package: data loading and quality checks, past-only features, models and benchmarks, evaluation, plots, all analyses |
+| `run_pipeline.py` | Entry point reproducing all results |
+| `tests/` | Unit tests for leakage-free features and forecasts |
+| `notebooks/analysis_revision1.ipynb` | Executed walk-through of the main analysis |
+| `results/` | Generated tables, figures and summaries, as reported in the article |
+| `tools/extract_climate.py` | Derives the regional climate series from raw CHIRPS v3 / ERA5-Land files (needs `rasterio`, `xarray`; raw files not included) |
 
 ## Data
 
-`results/tables/S1_Data_weekly_neonatal_deaths_by_district.csv` (also `paper/revision1/Supporting_Information/S1_Data.csv`)
-contains aggregated, non-identifiable weekly counts by district. Source: DHIS-Minsante-CM, Cameroon Ministry of
-Public Health; access facilitated by the Regional Health Delegation of Maroua.
+* **Outcome data** — aggregated, non-identifiable weekly counts of reported neonatal deaths by health district,
+  Far North Region of Cameroon, 2018–2025. Source: DHIS-Minsante-CM (https://dhis-minsante-cm.org), Cameroon
+  Ministry of Public Health; access facilitated by the Regional Health Delegation of Maroua. The same data are
+  provided with the article as S1 Data.
+* **Covariates** — monthly malaria cases (DHIS-Minsante-CM, data element MAPE16_H_13); CHIRPS v3 rainfall
+  (Funk et al., 2015) and ERA5-Land (Muñoz-Sabater et al., 2021) averaged over the GADM 4.1 Extrême-Nord polygon.
+* **Boundaries** — OCHA Common Operational Datasets (INC/OCHA, CC BY-IGO 3.0), GADM 4.1 and Natural Earth.
 
-To validate against 2024–2025 observations, replace the extract with one covering those years and adapt the
-date filter in `nnm_forecast/data.py::load_raw`.
+## Citation
 
-## Covariates (exploratory, `python -m nnm_forecast.covariate_analysis`)
-
-* `data and code/covariates/malaria_cases_monthly_by_district_2018_2024.xls` — monthly malaria cases (DHIS2, MAPE16_H_13).
-* `data and code/covariates/climate_monthly_far_north_2007_2026.csv` — Far North means of CHIRPS v3 rainfall and
-  ERA5-Land temperature, humidity, soil water, radiation, derived with `tools/extract_climate.py` from the raw files of
-  github.com/2zalab/Game-Theoretic-Machine-Learning (`data/raw/climate`, 3.1 GB, not copied) over the GADM 4.1
-  Extrême-Nord polygon.
-* Covariates enter as values of month(t) − 2 (available at the forecast origin for horizons ≤ 4 weeks); month(t) − 1
-  is an optimistic sensitivity analysis. Results: `results/tables/S9_Table_covariates_malaria_climate.csv`.
-
-## District-level analyses and Figure 1
-
-```bash
-python -m nnm_forecast.district   # S10–S13 Tables, Fig 9: concentration, hierarchical forecasts, monitoring, Maroua 2 sensitivity
-```
-
-```bash
-python -m nnm_forecast.maps       # Fig 1 from OCHA COD-AB (CC BY-IGO 3.0) and Natural Earth boundaries
-```
-
-Boundary files are in `data and code/covariates/boundaries/`. Health-district polygons are not openly available; a
-DHIS2 GeoJSON export of the organisation units would allow drawing them.
-
-## External temporal validation 2024–2025
-
-```bash
-python -m nnm_forecast.external_validation   # S14–S17 Tables, Fig 10 (models trained on 2018–2023, then frozen)
-```
-
-Data: `data and code/Deces_neonatals_hebdo_districts_2018-2025.xlsx` (DHIS2 extract of 9 Nov 2026; 2018–2023 identical to
-`5ans.xls`; from 2024, early + late neonatal deaths are summed).
-
-## Sensitivity analysis: annual re-training (2018–2024 → 2025)
-
-```bash
-python -m nnm_forecast.retrain_2024   # S19 Table: re-trained and re-tuned on 2018–2024, evaluated on 2025
-```
+Please cite the article and this repository (see `CITATION.cff`).

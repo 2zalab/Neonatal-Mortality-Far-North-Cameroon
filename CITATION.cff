@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Forecasting weekly reported neonatal deaths from routine HMIS data in Far North Cameroon: code and data"
+type: software
+license: MIT
+repository-code: "https://github.com/2zalab/Neonatal-Mortality-Far-North-Cameroon"
+authors:
+  - family-names: Touza
+    given-names: Isaac
+    orcid: "https://orcid.org/0009-0003-6288-9458"
+    affiliation: "University of Maroua, Cameroon"
+  - family-names: Lossou Raihana
+    given-names: Faraï
+    orcid: "https://orcid.org/0009-0000-2599-9584"
+    affiliation: "University of Maroua, Cameroon"
+  - family-names: Kaladzavi
+    given-names: Guidedi
+    orcid: "https://orcid.org/0000-0002-8414-214X"
+    affiliation: "University of Maroua, Cameroon"
+keywords: [neonatal mortality, forecasting, HMIS, DHIS2, XGBoost, LightGBM, time series, Cameroon]
