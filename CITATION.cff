@@ -3,6 +3,7 @@ message: "If you use this code or data, please cite it as below."
 title: "Forecasting weekly reported neonatal deaths from routine HMIS data in Far North Cameroon: code and data"
 type: software
 license: MIT
+doi: "10.5281/zenodo.25584942"
 repository-code: "https://github.com/2zalab/Neonatal-Mortality-Far-North-Cameroon"
 authors:
   - family-names: Touza
