@@ -1,0 +1,13 @@
+{
+  "title": "Forecasting weekly reported neonatal deaths from routine HMIS data in Far North Cameroon: code and data",
+  "upload_type": "software",
+  "description": "Data (aggregated weekly reported neonatal deaths by health district, Far North Region of Cameroon, 2018-2025) and complete, tested Python code reproducing all analyses, tables and figures of the article submitted to PLOS Global Public Health (PGPH-D-26-02192).",
+  "creators": [
+    {"name": "Touza, Isaac", "affiliation": "University of Maroua, Cameroon", "orcid": "0009-0003-6288-9458"},
+    {"name": "Lossou Raihana, Faraï", "affiliation": "University of Maroua, Cameroon", "orcid": "0009-0000-2599-9584"},
+    {"name": "Kaladzavi, Guidedi", "affiliation": "University of Maroua, Cameroon", "orcid": "0000-0002-8414-214X"}
+  ],
+  "license": "MIT",
+  "keywords": ["neonatal mortality", "forecasting", "HMIS", "DHIS2", "machine learning", "time series", "Cameroon"],
+  "access_right": "open"
+}
