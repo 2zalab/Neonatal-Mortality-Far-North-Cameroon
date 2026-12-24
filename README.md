@@ -1,5 +1,7 @@
 # Forecasting weekly reported neonatal deaths from routine HMIS data — Far North Cameroon
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25584942.svg)](https://doi.org/10.5281/zenodo.25584942)
+
 Data and complete code for the article *“Machine learning forecasting of weekly reported neonatal deaths from
 routine HMIS data in Far North Cameroon: a temporally validated comparison of XGBoost, LightGBM and conventional
 time-series benchmarks”* (PLOS Global Public Health, manuscript PGPH-D-26-02192).
@@ -8,7 +10,7 @@ Authors: Isaac Touza (ORCID 0009-0003-6288-9458, corresponding author, isaac_tou
 Faraï Lossou Raihana (0009-0000-2599-9584), Guidedi Kaladzavi (0000-0002-8414-214X) — University of Maroua, Cameroon.
 
 All author-generated code is released under the MIT licence (see `LICENSE`). A versioned, citable archive of this
-repository is deposited on Zenodo (see `CITATION.cff`; the DOI is given in the article's Data Availability statement).
+repository is deposited on Zenodo: https://doi.org/10.5281/zenodo.25584942.
 
 ## Requirements
 
